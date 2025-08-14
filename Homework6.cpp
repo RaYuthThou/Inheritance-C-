@@ -192,13 +192,13 @@ int main(){
        switch(ch){
        	case 1:{
        		cout <<"\n\t1.Assign 3 object to base class."<<endl;
-       		Assgin_V1[0].setName("ThouRayuth");
+       		Assgin_V1[0].setName("KakKa");
        		Assgin_V1[0].SetCode(1000);
        		
-       		Assgin_V1[1].setName("LomPovthida");
+       		Assgin_V1[1].setName("kloyTa");
        		Assgin_V1[1].SetCode(1001); 
        		
-       		Assgin_V1[2].setName("Narong");
+       		Assgin_V1[2].setName("NinTong");
        		Assgin_V1[2].SetCode(1002);
        		cout<<"\n\t\tCode\t\tName";
        		cout <<"\n\t----------------------------------------"; 
@@ -333,4 +333,5 @@ int main(){
 
    
     return 0;
+
 }
